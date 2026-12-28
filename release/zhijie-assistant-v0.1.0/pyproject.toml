@@ -1,0 +1,13 @@
+[build-system]
+requires = []
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zhijie-assistant-release"
+version = "0.1.0"
+description = "Offline-verifiable Zhijie Genesis V4 assistant release"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+zhijie = "zhijie_cli:main"

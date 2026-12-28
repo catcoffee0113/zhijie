@@ -1,0 +1,2 @@
+# Genesis V4 offline checks use the Python standard library only.
+# Real model adapters may add their own dependencies outside this release package.

@@ -1,0 +1,548 @@
+﻿{
+    "package":  "zhijie-assistant-v0.1.0",
+    "generated_utc":  "2026-12-28T05:55:13.6089459Z",
+    "files":  [
+                  {
+                      "path":  "AGENTS.md",
+                      "bytes":  2193,
+                      "sha256":  "cef460bc405e6e6119a9ce4784c1afac326e44f0933bf792db800350db17c6f6"
+                  },
+                  {
+                      "path":  "config.example.json",
+                      "bytes":  540,
+                      "sha256":  "bf0d84e822b082471301c5d44a0eeea248d0a627af3e228254f5570c0ecdd97b"
+                  },
+                  {
+                      "path":  "docs/ARCHITECTURE.md",
+                      "bytes":  1219,
+                      "sha256":  "e0b5e5f019e47648bc0574c93f0493909952c2dfc2286fbb0c3fbce649caa82f"
+                  },
+                  {
+                      "path":  "docs/SAFETY_BOUNDARIES.md",
+                      "bytes":  676,
+                      "sha256":  "f4a6e80c851128f5bfa6fc84e1a07703a86c3c10575e67dc90366a308f93af9d"
+                  },
+                  {
+                      "path":  "docs/STYLE_AND_HUMANIZATION.md",
+                      "bytes":  1340,
+                      "sha256":  "58f9d8709786869c84cac1b8e69a79966f7ea31c990d712add95a6960600aabd"
+                  },
+                  {
+                      "path":  "examples/synthetic_project/README.md",
+                      "bytes":  499,
+                      "sha256":  "687af5a28528b4826e92a4142444c13ae37456601b8d16f155d427fbad9e12b4"
+                  },
+                  {
+                      "path":  "LICENSE",
+                      "bytes":  1076,
+                      "sha256":  "324fa83d60bd20035ff4db938c219c93fdaea53f4600e5f5034cd4bae57766f2"
+                  },
+                  {
+                      "path":  "MANIFEST.json",
+                      "bytes":  9791,
+                      "sha256":  "4c17270ce146e9dac267916acf11d613f4f325275f7ec23356f58dec5cb74b45"
+                  },
+                  {
+                      "path":  "NOTICE.md",
+                      "bytes":  463,
+                      "sha256":  "5661ff4115efa5f149745a5db77b4e2371a36feb353fd28768dcf2eaa58dbd44"
+                  },
+                  {
+                      "path":  "pyproject.toml",
+                      "bytes":  294,
+                      "sha256":  "31daf4c48aef0d10f19f0f154796f823e1f8265d40f3dde8ddc21e60c1055bab"
+                  },
+                  {
+                      "path":  "README.md",
+                      "bytes":  3452,
+                      "sha256":  "c905353d54958d282378222c4827e9562ff35bc68fad235ad4986bcc29df4301"
+                  },
+                  {
+                      "path":  "requirements.txt",
+                      "bytes":  149,
+                      "sha256":  "0d3b86823d70afbc6cd17188c8cad0e1ff00c2740557463513e8fea80523cabd"
+                  },
+                  {
+                      "path":  "scripts/verify_release.py",
+                      "bytes":  1871,
+                      "sha256":  "be72940c94953e2539ac07264215670ae15343c57fbfbc0e83f174893a7a9a57"
+                  },
+                  {
+                      "path":  "source/chapter61_qwen35_trial.py",
+                      "bytes":  12176,
+                      "sha256":  "a685f0d25f997074958f46f1482ab0c9cd22bb45a01131608c434a19ad869c18"
+                  },
+                  {
+                      "path":  "source/demo_genesis_v4.py",
+                      "bytes":  9361,
+                      "sha256":  "358932b1fbcadf0ff19ea27951476286b9c059ce12a4d277282c4aeb0fef934b"
+                  },
+                  {
+                      "path":  "source/fetch144.py",
+                      "bytes":  4172,
+                      "sha256":  "272fbb2a904d25626e7112d5a41caa7ddf7c8b8f80c178834c3e7dbb062da7cc"
+                  },
+                  {
+                      "path":  "source/multimind/__init__.py",
+                      "bytes":  958,
+                      "sha256":  "2147089b15db743bbccf58dac6ed5cb3860488125a9bcb5318369a8bf7d1153a"
+                  },
+                  {
+                      "path":  "source/multimind/books.py",
+                      "bytes":  2928,
+                      "sha256":  "b9b54cd26ca7776a350a153e7eb82d903d236de2293c2d2ffc230526b02043b1"
+                  },
+                  {
+                      "path":  "source/multimind/calibration199.py",
+                      "bytes":  6408,
+                      "sha256":  "e753f5f4681f7d0ad5b164e1cfaf1a862b4a6ed7f587a554d710e216f73cf62e"
+                  },
+                  {
+                      "path":  "source/multimind/calibration201.py",
+                      "bytes":  4254,
+                      "sha256":  "9ca2439883f4df8c7e429a6f3a529ac622a18ab4a56bdee0d68ff1325a54831f"
+                  },
+                  {
+                      "path":  "source/multimind/candidates202.py",
+                      "bytes":  6456,
+                      "sha256":  "5e60160f6b07d5163d997d1cabfdc088d8eaa0bc5c80289a1aafe827f563d41c"
+                  },
+                  {
+                      "path":  "source/multimind/cases199.py",
+                      "bytes":  20706,
+                      "sha256":  "99a2b965029a163714d2ecf1c188abb809681f8a3b0120b993ebb89df3b14c66"
+                  },
+                  {
+                      "path":  "source/multimind/cluster198.py",
+                      "bytes":  31578,
+                      "sha256":  "887f34421855490e91703baa878fa09019d69bf86038b00bb918b5971eda581b"
+                  },
+                  {
+                      "path":  "source/multimind/evidence202.py",
+                      "bytes":  5716,
+                      "sha256":  "ac518e76c59653f4081e08431a7d0ffac50be9b03afcdd77d56151ef286f6c5a"
+                  },
+                  {
+                      "path":  "source/multimind/genesis/__init__.py",
+                      "bytes":  483,
+                      "sha256":  "6ee68789843b6e01cbb56967f42326a5c51c3c7560b191b3c3171bb9e8ec4b93"
+                  },
+                  {
+                      "path":  "source/multimind/genesis/bridge.py",
+                      "bytes":  5610,
+                      "sha256":  "f7108f9be411976e254f12abe43921e168267c059075022b75ac25c22809365d"
+                  },
+                  {
+                      "path":  "source/multimind/genesis/compiler.py",
+                      "bytes":  24883,
+                      "sha256":  "d1344e358981a6ee0977fb580bb8e4da925aea8ad2c252ee7df1a47cc1e32302"
+                  },
+                  {
+                      "path":  "source/multimind/genesis/deepening.py",
+                      "bytes":  44941,
+                      "sha256":  "4aa4abb38d2aa1aa48a8399d1ceccd4d8a329a1c7477c37481c0e003572cbed2"
+                  },
+                  {
+                      "path":  "source/multimind/genesis/definitions.py",
+                      "bytes":  19600,
+                      "sha256":  "14f7cfb2504a48f80df91d6615ed06bf2734ea501c41b15004c3cccce55870e8"
+                  },
+                  {
+                      "path":  "source/multimind/genesis/discussion.py",
+                      "bytes":  34653,
+                      "sha256":  "8cf7dbf2d195682e7bfad81f23c305a104ba24caa2a32eee7149417b00166724"
+                  },
+                  {
+                      "path":  "source/multimind/genesis/objects.py",
+                      "bytes":  13416,
+                      "sha256":  "ef5de7d7f9e6f41f71a9f00683e7ffdd7386f61f6a859d671c9154c90714b616"
+                  },
+                  {
+                      "path":  "source/multimind/genesis/research.py",
+                      "bytes":  19275,
+                      "sha256":  "8c7172de1d7804dc6a890b3ada780a6eb40cfc5ef248b1b85be663c1a39a6cfa"
+                  },
+                  {
+                      "path":  "source/multimind/genesis/schemas.py",
+                      "bytes":  9749,
+                      "sha256":  "fd2b47c332dda8763bd816e977b7613a7329407a7305694eb001113aa4f2150f"
+                  },
+                  {
+                      "path":  "source/multimind/genesis/studio.py",
+                      "bytes":  12753,
+                      "sha256":  "232a7259037e6e3ed2ce3bbdb8f6b02b6ed2e61f3c727f7c0ea38ff52a601a4d"
+                  },
+                  {
+                      "path":  "source/multimind/genesis/v3.py",
+                      "bytes":  62334,
+                      "sha256":  "e255e21ca989b4d8acf1c313335dff038dc87cfb08d2dc880f6d496757b9f52b"
+                  },
+                  {
+                      "path":  "source/multimind/genesis/v4.py",
+                      "bytes":  103332,
+                      "sha256":  "ee8eda1775a903bf3ea229b73be9efd821fef16620f9844da936c9a89f9b23a6"
+                  },
+                  {
+                      "path":  "source/multimind/genesis/world.py",
+                      "bytes":  4920,
+                      "sha256":  "74eaf7c8d47377b1d7449ffefae20259f7dd21beb0f94e1eb85c6bdf4167b9e6"
+                  },
+                  {
+                      "path":  "source/multimind/guarded202.py",
+                      "bytes":  6720,
+                      "sha256":  "f08ba79f024d4f06401ba3ce78b2b4e26c51c9f0b1d53271924ecf85b7902b25"
+                  },
+                  {
+                      "path":  "source/multimind/handoff202.py",
+                      "bytes":  3501,
+                      "sha256":  "f066876d1b7007cc3cec4ce0078cce96b1048e542198650fc12381371f869a08"
+                  },
+                  {
+                      "path":  "source/multimind/knowledge197.py",
+                      "bytes":  20376,
+                      "sha256":  "f34307cab5f2f2add3a88f8df9d9dd7a8cd033dd871590b34a72520c6dbef24b"
+                  },
+                  {
+                      "path":  "source/multimind/litmind_input.py",
+                      "bytes":  5798,
+                      "sha256":  "05cd52e94ec6e669e519676964b7c11f4545ce929c898879c9f01833031d5d92"
+                  },
+                  {
+                      "path":  "source/multimind/litmind_reasoning.py",
+                      "bytes":  23245,
+                      "sha256":  "b8cfc8e2b0437fc42df5eb91ca17eaf33ed6c3da281460f829248ffee46ff934"
+                  },
+                  {
+                      "path":  "source/multimind/long205/__init__.py",
+                      "bytes":  100,
+                      "sha256":  "9e6069d3140b57fdb02b4161322840b68654ffaf9b1756878dc929ea6688b17d"
+                  },
+                  {
+                      "path":  "source/multimind/long205/memory.py",
+                      "bytes":  9530,
+                      "sha256":  "a2054dfee3d0af19bb8cc9acf3e9a9ff52d4b6c7a9654fd71e88db2b920a650c"
+                  },
+                  {
+                      "path":  "source/multimind/long205/reading.py",
+                      "bytes":  16252,
+                      "sha256":  "7be20c4d949d4547e51fd9ed1cdc1d02298ba63acb35fca6c81298adb51e4cb5"
+                  },
+                  {
+                      "path":  "source/multimind/long205/runtime.py",
+                      "bytes":  12381,
+                      "sha256":  "d375360dac1b676c8a3c95864acaf9fb1de391d7b50ce2c6afbb3266c5e14721"
+                  },
+                  {
+                      "path":  "source/multimind/muse_profile.py",
+                      "bytes":  4301,
+                      "sha256":  "823771f83110b7b0ef6d18bd9db0dc790af1c70179a5539896eb8fd87a4ca3db"
+                  },
+                  {
+                      "path":  "source/multimind/production/__init__.py",
+                      "bytes":  2731,
+                      "sha256":  "7845468f1b5b197a5a8f6468fd5858ca5612ec6506fd28c2f7ee76a244a7738d"
+                  },
+                  {
+                      "path":  "source/multimind/production/abstract_input.py",
+                      "bytes":  3272,
+                      "sha256":  "00bd489d6a587135cf13b3e9af89bd6991bc7ee0ecaf439409c0d79f0fc027d9"
+                  },
+                  {
+                      "path":  "source/multimind/production/context.py",
+                      "bytes":  33679,
+                      "sha256":  "befec3dda7a3e44712d810051a58e5954f5a9e08235be6ad3847bb78c200ba25"
+                  },
+                  {
+                      "path":  "source/multimind/production/contracts.py",
+                      "bytes":  26671,
+                      "sha256":  "05a1c5efeb9d36a0883b378d629507cc85ef88512d3a84553a3b918fd837480c"
+                  },
+                  {
+                      "path":  "source/multimind/production/coordinator.py",
+                      "bytes":  54245,
+                      "sha256":  "68fd527f0456ab42c5ec2b135bd345ffc9ba22dfdac9af0e51c0b989f1b83cca"
+                  },
+                  {
+                      "path":  "source/multimind/production/engine.py",
+                      "bytes":  9702,
+                      "sha256":  "e59d14f491a4f0550b6066cc81fcf1c2da97dd3607f3da038dc711911ada23f4"
+                  },
+                  {
+                      "path":  "source/multimind/production/ingest.py",
+                      "bytes":  5696,
+                      "sha256":  "7394696a2ff21af5c43a3fa7f7ba991beee9dead31e804316b048a00ce3b969f"
+                  },
+                  {
+                      "path":  "source/multimind/production/ledger.py",
+                      "bytes":  2910,
+                      "sha256":  "ae73876e426dd7f0db9ada97b757c5887ad92536e4b61d7721b28bd70b2d5854"
+                  },
+                  {
+                      "path":  "source/multimind/production/litmind.py",
+                      "bytes":  10695,
+                      "sha256":  "19b51ddc876f4c5d0790bd8bbbc9d64dcee36666e50dd302ef9decd05c585d29"
+                  },
+                  {
+                      "path":  "source/multimind/production/narrative.py",
+                      "bytes":  27863,
+                      "sha256":  "c94ecf1c54a33876f3f3eddbaf520f7a3c27072f33d9272f6e88e0951de88174"
+                  },
+                  {
+                      "path":  "source/multimind/production/outline_revision.py",
+                      "bytes":  13468,
+                      "sha256":  "f261a5c04fd03f811f3101edb6911f8460b214521ae9310915dc76553f453267"
+                  },
+                  {
+                      "path":  "source/multimind/production/qwen.py",
+                      "bytes":  155403,
+                      "sha256":  "8354c90380ed881dab9aa0f0d2d899807164208deb1d418a1a3ce50fd3409808"
+                  },
+                  {
+                      "path":  "source/multimind/production/qwen_world_reasoner.py",
+                      "bytes":  13515,
+                      "sha256":  "81e452fbe3c6da6230730d76fececcd84ae223a47585cde9d0923d9efc6a537a"
+                  },
+                  {
+                      "path":  "source/multimind/production/reading_support.py",
+                      "bytes":  6846,
+                      "sha256":  "77b8a3c9641d985b27f5fe0bd09ddd4230e33bc9ab73ce14c0a6f508835849a8"
+                  },
+                  {
+                      "path":  "source/multimind/production/run.py",
+                      "bytes":  20619,
+                      "sha256":  "efbd6747180c6ba77c9a724eac9c6afc2d527f2a7db23503753742cbc11c48d8"
+                  },
+                  {
+                      "path":  "source/multimind/production/state.py",
+                      "bytes":  2700,
+                      "sha256":  "aaece70118502469b86a5b7e6589c1bbbb3cbbf493f43df2cfd9913f84bc0be8"
+                  },
+                  {
+                      "path":  "source/multimind/production/style.py",
+                      "bytes":  11858,
+                      "sha256":  "e7375c1d48ab367cfd4c1d48a0f36f280a7384101199e61f07c85fc79676c95c"
+                  },
+                  {
+                      "path":  "source/multimind/production/trained_roles.py",
+                      "bytes":  6215,
+                      "sha256":  "4f74d69322954f2f9863686c1114d5bd862ed6336de39758ac87d4d3a005e9ac"
+                  },
+                  {
+                      "path":  "source/multimind/production/volume_outline.py",
+                      "bytes":  5494,
+                      "sha256":  "f1ce30b5ebd1bf9ae9d6d70f0ceb098fe4456dbfe8e0aae8b7f03a6fe8b63206"
+                  },
+                  {
+                      "path":  "source/multimind/qwen3_context.py",
+                      "bytes":  3404,
+                      "sha256":  "d0cd22655fddfe60faa04bd9a4ca9e410b403c184d70d1b97ba15a267b940d71"
+                  },
+                  {
+                      "path":  "source/multimind/reading198.py",
+                      "bytes":  14165,
+                      "sha256":  "dba850a914c5efd116e53864f43be281cf2588bf6366b166fd83aaa829ac2dcf"
+                  },
+                  {
+                      "path":  "source/multimind/reconcile202.py",
+                      "bytes":  3548,
+                      "sha256":  "b41d18700c2121b1732f09a2c64cdc68369e6072803206f5e29dfec2ab383668"
+                  },
+                  {
+                      "path":  "source/multimind/scope202.py",
+                      "bytes":  6303,
+                      "sha256":  "077e8c74a9f0398f6367fae2a1691adb05360a1d90d69fe7c426b761fa5e71a1"
+                  },
+                  {
+                      "path":  "source/multimind/split201.py",
+                      "bytes":  3503,
+                      "sha256":  "3f46def181326a8dd87d9150afca8782884140c94ff8d7868c66c14e466b299d"
+                  },
+                  {
+                      "path":  "source/multimind/timeline197.py",
+                      "bytes":  14888,
+                      "sha256":  "fd28147b8b36c90b75027eb9f6de995b2d3dfb61606ea3a95036f5168d9fc8f6"
+                  },
+                  {
+                      "path":  "source/multimind/world_interface.py",
+                      "bytes":  20416,
+                      "sha256":  "1f0d7037f8c0f11f4a2aae8c73e5a0f68c7cb1e95e18b226020a7bab5072376b"
+                  },
+                  {
+                      "path":  "source/multimind/world_sandbox.py",
+                      "bytes":  4107,
+                      "sha256":  "4a2154d9ba686d18836c6df8d88100b4957d1762c4bc511c8d773724d68109c3"
+                  },
+                  {
+                      "path":  "source/multimind/world196.py",
+                      "bytes":  44216,
+                      "sha256":  "728c3663618c1ba792340ab5c5333333c52ede0da54e955c2eed47781406ec1b"
+                  },
+                  {
+                      "path":  "source/outline_expand_qwen8b_64k.py",
+                      "bytes":  17359,
+                      "sha256":  "903a06dd59f9f586e3b8a5172a87c738b55c9a59d10a5ce084c4796f6a10c134"
+                  },
+                  {
+                      "path":  "source/outline_expand_test.py",
+                      "bytes":  16375,
+                      "sha256":  "a633eddbebea1db85969c6336c1ab9a50c38c730b4cc8afa883d676958fcda7c"
+                  },
+                  {
+                      "path":  "source/outline_volume_qwen8b_64k.py",
+                      "bytes":  12832,
+                      "sha256":  "1be54b49ca55f2d3693c9115951818197032d0cc29cbdb00e2ec4b4ac02f2f3e"
+                  },
+                  {
+                      "path":  "source/server144.py",
+                      "bytes":  6388,
+                      "sha256":  "3bbe8132ee093310fe931413e4ef57ac8771d5b8506050691d023bc0037204de"
+                  },
+                  {
+                      "path":  "source/test_actor_context_growth.py",
+                      "bytes":  2865,
+                      "sha256":  "e2551d8caaf11e910cab83e5ea323bcc2663b9590388e87cb5fd0d7518c10d4b"
+                  },
+                  {
+                      "path":  "source/test_actor_lifecycle_contract.py",
+                      "bytes":  3276,
+                      "sha256":  "826d2b6bd21b4fe00b1c168f90005632bd174d2c0560bd673dd9c585bf59956a"
+                  },
+                  {
+                      "path":  "source/test_genesis.py",
+                      "bytes":  8294,
+                      "sha256":  "227b5860bb50c56fa58eb215e0656df0725bd5435d8609e99647b6d04e4b7b42"
+                  },
+                  {
+                      "path":  "source/test_genesis_bridge.py",
+                      "bytes":  17514,
+                      "sha256":  "ca4514b0d6bc61e69e126bf1e932527239f1ad4fe78424f7ab003e3575a431a5"
+                  },
+                  {
+                      "path":  "source/test_genesis_v2.py",
+                      "bytes":  15871,
+                      "sha256":  "36e743255ad4b22ac8769bfe58cf65f7fddce93545bf0a218b3bd1b464fc9e9c"
+                  },
+                  {
+                      "path":  "source/test_genesis_v3.py",
+                      "bytes":  12851,
+                      "sha256":  "747b2433d7bb94ad0bbecb9961f5aa4f67d1ddd6af125b8bed3d64a8049f0d1a"
+                  },
+                  {
+                      "path":  "source/test_genesis_v4.py",
+                      "bytes":  122693,
+                      "sha256":  "6e8b54c18f202308b9f21f01db097edcbc6e5d415b8c8989a0d323653966ea77"
+                  },
+                  {
+                      "path":  "source/test_genesis_v4_repairs.py",
+                      "bytes":  10175,
+                      "sha256":  "e653fd8688b231341341aac9096692473bf04ad3eb0ed601f3d4f5f25e657f0e"
+                  },
+                  {
+                      "path":  "source/test_outline_revision.py",
+                      "bytes":  5266,
+                      "sha256":  "31812aefee1ecb4c454291939702b2e7df788eb3bdf3aa8c6c19bd312514af7e"
+                  },
+                  {
+                      "path":  "source/test_production_architecture.py",
+                      "bytes":  7827,
+                      "sha256":  "bb0eedf80675e048fbd5f27ee5602f070eec44717a24186c256c7ed3c55a538b"
+                  },
+                  {
+                      "path":  "source/test_production_collaboration.py",
+                      "bytes":  3062,
+                      "sha256":  "830f646135b2905cf0c01e40c54ccc084f13f879b4ef017a8d1f064115e61c61"
+                  },
+                  {
+                      "path":  "source/test_production_engine.py",
+                      "bytes":  4554,
+                      "sha256":  "60ac928dff94bb13db215554373d41707db91dd90514ba89f64b948711948867"
+                  },
+                  {
+                      "path":  "source/test_production_repairs.py",
+                      "bytes":  3090,
+                      "sha256":  "19ab7ec31e844409d7c850ce04652fc221c83acd0094c25496fcde410a516a9c"
+                  },
+                  {
+                      "path":  "source/test_production_staged.py",
+                      "bytes":  2922,
+                      "sha256":  "cdb4cef86b39bbf0cb92e229fb91e62189e4650a87c1522ee01559a7a1a41664"
+                  },
+                  {
+                      "path":  "source/test_prompt_context_budget.py",
+                      "bytes":  1348,
+                      "sha256":  "eeb90e31675f2be0f428aeea8ebac3a26f42ae29d52948f515d6ddf31c7ff022"
+                  },
+                  {
+                      "path":  "source/test_rolling_progress_contract.py",
+                      "bytes":  5388,
+                      "sha256":  "5837d4c3e8405fd5e73d4b8a95ae23b604c560ddd923fe150bc8704de0ea0189"
+                  },
+                  {
+                      "path":  "source/test_unified_world_interface.py",
+                      "bytes":  2859,
+                      "sha256":  "abffdfe9e6f58d5a4f16576f6546fa6948cfc900c6d78e0e2b92604fa60944b3"
+                  },
+                  {
+                      "path":  "source/test_volume_outline.py",
+                      "bytes":  840,
+                      "sha256":  "00ab13ddb2a45b9bce6abdff3ff173a4b8238e8e8473e15d207b294dd7da5e44"
+                  },
+                  {
+                      "path":  "source/test_world_interface.py",
+                      "bytes":  5790,
+                      "sha256":  "9a81b10748b2aa6d92a788e546870020f87ac06c8f08ce2b86d8890442dbc09f"
+                  },
+                  {
+                      "path":  "source/test_world_sandbox.py",
+                      "bytes":  2347,
+                      "sha256":  "89117e73bb43c1f28addc4c307c4ade612fc2207a16767025f485d76be484083"
+                  },
+                  {
+                      "path":  "source/test_world196.py",
+                      "bytes":  17482,
+                      "sha256":  "3815f2cdaba73464e3d9558b221aae1e8e4fdbe52468389411b3a82e3985733d"
+                  },
+                  {
+                      "path":  "source/test_world197.py",
+                      "bytes":  17990,
+                      "sha256":  "250965cdad275df6186bf4e498e68efaee6e7327e18c47978529f4e91f9b48a1"
+                  },
+                  {
+                      "path":  "source/zhijie_modes.py",
+                      "bytes":  5192,
+                      "sha256":  "cb18377e75f4b3ee7dd40eceaf70b699c881bca6f07a19e4f09cdbd77bbb69de"
+                  },
+                  {
+                      "path":  "verify.py",
+                      "bytes":  2215,
+                      "sha256":  "0137bcea5a3f03e2df2c781ddda2e771bded4738aa7c167b42670d340c5dcedb"
+                  },
+                  {
+                      "path":  "ZHIJIE_ASSISTANT.md",
+                      "bytes":  3169,
+                      "sha256":  "832d6d5785605a226f680ffdba0d60281135b7507464b70b457a063e409dfdab"
+                  },
+                  {
+                      "path":  "zhijie_cli.py",
+                      "bytes":  5546,
+                      "sha256":  "22c7bf4479e590d17636719e5235e73ae2ba0e04c64a28b3fbe90b65740fda06"
+                  }
+              ],
+    "excludes":  [
+                     "小说正文",
+                     "storage",
+                     "_backups",
+                     "_deai_lab_*",
+                     "Cookie",
+                     "CSRF",
+                     "会话令牌",
+                     "浏览器配置",
+                     "本地模型权重",
+                     "运行日志"
+                 ],
+    "known_limits":  [
+                         "真实模型和GUI未随包提供",
+                         "第三方AI检测器分数未验证",
+                         "旧MANIFEST基线校验需在未修改的开发树上运行"
+                     ]
+}

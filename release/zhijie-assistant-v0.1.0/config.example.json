@@ -1,0 +1,25 @@
+{
+  "version": "0.1.0",
+  "model": {
+    "enabled": false,
+    "provider": "offline-synthetic",
+    "endpoint": "",
+    "model_name": "",
+    "api_key_env": ""
+  },
+  "project": {
+    "default_root": "projects",
+    "auto_commit": false,
+    "preserve_originals": true
+  },
+  "style": {
+    "profile_file": "style-profile.json",
+    "humanize_mode": "diagnostic_only",
+    "third_party_detector_claims": false
+  },
+  "safety": {
+    "allow_network": false,
+    "allow_platform_publish": false,
+    "require_author_confirmation": true
+  }
+}
