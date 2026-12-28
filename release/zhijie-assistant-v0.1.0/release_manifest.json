@@ -1,6 +1,6 @@
 {
   "package": "zhijie-assistant-v0.1.0",
-  "generated_utc": "2026-12-28T06:20:00Z",
+  "generated_utc": "2026-12-28T06:41:36Z",
   "files": [
     {
       "path": "AGENTS.md",
@@ -18,9 +18,14 @@
       "sha256": "e0b5e5f019e47648bc0574c93f0493909952c2dfc2286fbb0c3fbce649caa82f"
     },
     {
+      "path": "docs/CASE_GIANT_AND_THERMAL_BELT.md",
+      "bytes": 6102,
+      "sha256": "3bc6bccc3c3a200f3be8db1d104dc6ad8e25b9341dfe4fbd16f59c1d434fbf4d"
+    },
+    {
       "path": "docs/EXPERIMENTAL_LIMITATIONS.md",
-      "bytes": 2204,
-      "sha256": "b4a2179f7e7f1a87786b2f77df06455104f21563733fb03414b1e6d4f8302f5e"
+      "bytes": 2731,
+      "sha256": "e3e36c6f37c2eebc7b362718878f762f6e0a720f0cfea653baef50a5d263faf8"
     },
     {
       "path": "docs/PINK_ELEPHANT_AND_NEGATIVE_PROMPTING.md",
@@ -49,8 +54,8 @@
     },
     {
       "path": "docs/TECHNICAL_WHITEPAPER.md",
-      "bytes": 5210,
-      "sha256": "b31b9b770b16793fa28eb9ec0d86a645602d4af17a627156148321887b9e0969"
+      "bytes": 6897,
+      "sha256": "68cb01bddd6b82e8162c8735a268402b62a401b310fa157643dfbcf2772ee438"
     },
     {
       "path": "examples/synthetic_project/README.md",
@@ -79,8 +84,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4706,
-      "sha256": "6103803f8e7a96f313ebd31c5d487c742b8dbb1c47a6a760c259b3d9bf9e4a64"
+      "bytes": 5426,
+      "sha256": "375478b6a7bde8e663efd5867f392f4595d06e72130d2876ae939c64d9e2e412"
     },
     {
       "path": "repro/__init__.py",
