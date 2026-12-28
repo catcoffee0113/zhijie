@@ -1,0 +1,1039 @@
+{
+  "total": 92,
+  "bundles": [
+    {
+      "bundle": "chapters_bundle_01.json",
+      "chapters": [
+        1,
+        2,
+        3
+      ],
+      "bytes": 36052
+    },
+    {
+      "bundle": "chapters_bundle_02.json",
+      "chapters": [
+        4,
+        5
+      ],
+      "bytes": 28168
+    },
+    {
+      "bundle": "chapters_bundle_03.json",
+      "chapters": [
+        6,
+        7
+      ],
+      "bytes": 30606
+    },
+    {
+      "bundle": "chapters_bundle_04.json",
+      "chapters": [
+        8,
+        9,
+        10
+      ],
+      "bytes": 32784
+    },
+    {
+      "bundle": "chapters_bundle_05.json",
+      "chapters": [
+        11,
+        12,
+        13
+      ],
+      "bytes": 36761
+    },
+    {
+      "bundle": "chapters_bundle_06.json",
+      "chapters": [
+        14,
+        15
+      ],
+      "bytes": 30300
+    },
+    {
+      "bundle": "chapters_bundle_07.json",
+      "chapters": [
+        16,
+        17
+      ],
+      "bytes": 27093
+    },
+    {
+      "bundle": "chapters_bundle_08.json",
+      "chapters": [
+        18,
+        19
+      ],
+      "bytes": 35859
+    },
+    {
+      "bundle": "chapters_bundle_09.json",
+      "chapters": [
+        20,
+        21,
+        22
+      ],
+      "bytes": 29231
+    },
+    {
+      "bundle": "chapters_bundle_10.json",
+      "chapters": [
+        23,
+        24,
+        25
+      ],
+      "bytes": 36988
+    },
+    {
+      "bundle": "chapters_bundle_11.json",
+      "chapters": [
+        26,
+        27,
+        28
+      ],
+      "bytes": 31292
+    },
+    {
+      "bundle": "chapters_bundle_12.json",
+      "chapters": [
+        29,
+        30,
+        31
+      ],
+      "bytes": 32163
+    },
+    {
+      "bundle": "chapters_bundle_13.json",
+      "chapters": [
+        32,
+        33,
+        34
+      ],
+      "bytes": 32437
+    },
+    {
+      "bundle": "chapters_bundle_14.json",
+      "chapters": [
+        35,
+        36,
+        37
+      ],
+      "bytes": 35419
+    },
+    {
+      "bundle": "chapters_bundle_15.json",
+      "chapters": [
+        38,
+        39,
+        40,
+        41
+      ],
+      "bytes": 36964
+    },
+    {
+      "bundle": "chapters_bundle_16.json",
+      "chapters": [
+        42,
+        43,
+        44
+      ],
+      "bytes": 27891
+    },
+    {
+      "bundle": "chapters_bundle_17.json",
+      "chapters": [
+        45,
+        46,
+        47
+      ],
+      "bytes": 36757
+    },
+    {
+      "bundle": "chapters_bundle_18.json",
+      "chapters": [
+        48,
+        49,
+        50
+      ],
+      "bytes": 30493
+    },
+    {
+      "bundle": "chapters_bundle_19.json",
+      "chapters": [
+        51,
+        52,
+        53
+      ],
+      "bytes": 36704
+    },
+    {
+      "bundle": "chapters_bundle_20.json",
+      "chapters": [
+        54,
+        55,
+        56,
+        57
+      ],
+      "bytes": 37369
+    },
+    {
+      "bundle": "chapters_bundle_21.json",
+      "chapters": [
+        58,
+        59,
+        60
+      ],
+      "bytes": 30277
+    },
+    {
+      "bundle": "chapters_bundle_22.json",
+      "chapters": [
+        61,
+        62,
+        63
+      ],
+      "bytes": 34392
+    },
+    {
+      "bundle": "chapters_bundle_23.json",
+      "chapters": [
+        64,
+        65,
+        66
+      ],
+      "bytes": 37823
+    },
+    {
+      "bundle": "chapters_bundle_24.json",
+      "chapters": [
+        67,
+        68,
+        69
+      ],
+      "bytes": 29005
+    },
+    {
+      "bundle": "chapters_bundle_25.json",
+      "chapters": [
+        70,
+        71
+      ],
+      "bytes": 28972
+    },
+    {
+      "bundle": "chapters_bundle_26.json",
+      "chapters": [
+        72,
+        73
+      ],
+      "bytes": 35215
+    },
+    {
+      "bundle": "chapters_bundle_27.json",
+      "chapters": [
+        74,
+        75,
+        76
+      ],
+      "bytes": 31544
+    },
+    {
+      "bundle": "chapters_bundle_28.json",
+      "chapters": [
+        77,
+        78,
+        79
+      ],
+      "bytes": 32043
+    },
+    {
+      "bundle": "chapters_bundle_29.json",
+      "chapters": [
+        80,
+        81
+      ],
+      "bytes": 28956
+    },
+    {
+      "bundle": "chapters_bundle_30.json",
+      "chapters": [
+        82,
+        83
+      ],
+      "bytes": 25147
+    },
+    {
+      "bundle": "chapters_bundle_31.json",
+      "chapters": [
+        84,
+        85,
+        86
+      ],
+      "bytes": 33686
+    },
+    {
+      "bundle": "chapters_bundle_32.json",
+      "chapters": [
+        87,
+        88
+      ],
+      "bytes": 20635
+    },
+    {
+      "bundle": "chapters_bundle_33.json",
+      "chapters": [
+        89,
+        90
+      ],
+      "bytes": 27236
+    },
+    {
+      "bundle": "chapters_bundle_34.json",
+      "chapters": [
+        91,
+        92
+      ],
+      "bytes": 27946
+    }
+  ],
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "NO.001",
+      "file": "ch_001.txt",
+      "bytes": 15735,
+      "chars": 5305,
+      "first_30": "林栖把玻璃瓶往柜台上一磕，震得那几片浮游藻灯也跟着跳了两下。"
+    },
+    {
+      "chapter": 2,
+      "title": "NO.002",
+      "file": "ch_002.txt",
+      "bytes": 12512,
+      "chars": 4214,
+      "first_30": "沿着旧巢岛东坡一路摸到裂缝外沿，浮土越往里走越松软，风里混着"
+    },
+    {
+      "chapter": 3,
+      "title": "NO.003",
+      "file": "ch_003.txt",
+      "bytes": 7778,
+      "chars": 2622,
+      "first_30": "两人顺着东边苔径一路摸到浮土河弯角。半道上，林栖还顺手刮了几"
+    },
+    {
+      "chapter": 4,
+      "title": "NO.004",
+      "file": "ch_004.txt",
+      "bytes": 10838,
+      "chars": 3662,
+      "first_30": "林栖把阿禾肩膀按下去那一下，比刚才拍蚊子还轻，声音压得低，却"
+    },
+    {
+      "chapter": 5,
+      "title": "NO.005",
+      "file": "ch_005.txt",
+      "bytes": 17312,
+      "chars": 5820,
+      "first_30": "话音一落，阿禾便先一步扎进裂隙深处，橘红马尾在雾影里一晃就没"
+    },
+    {
+      "chapter": 6,
+      "title": "NO.006",
+      "file": "ch_006.txt",
+      "bytes": 14744,
+      "chars": 4970,
+      "first_30": "渡过浮土河，两人压低袖口遮住腕上的白痕，只从老藤和审计司队员"
+    },
+    {
+      "chapter": 7,
+      "title": "NO.007",
+      "file": "ch_007.txt",
+      "bytes": 15843,
+      "chars": 5323,
+      "first_30": "笑声落进河风里，两人却没急着撤出废弃实验区。方才那场“逆向晶"
+    },
+    {
+      "chapter": 8,
+      "title": "NO.008",
+      "file": "ch_008.txt",
+      "bytes": 14757,
+      "chars": 4985,
+      "first_30": "阿禾的左臂在奔跑中猛地一划，指尖蹭到地上那层还没散尽的灰白粉"
+    },
+    {
+      "chapter": 9,
+      "title": "NO.009",
+      "file": "ch_009.txt",
+      "bytes": 8940,
+      "chars": 3014,
+      "first_30": "斗篷下摆刚散出那层净春菌孢子雾，浅滩里便有一只胆大的游春兽幼"
+    },
+    {
+      "chapter": 10,
+      "title": "NO.010",
+      "file": "ch_010.txt",
+      "bytes": 9058,
+      "chars": 3048,
+      "first_30": "可暗巷的死寂连两息都没撑住。暖橙光尾刚灭，拐角暗处冷不防扑出"
+    },
+    {
+      "chapter": 11,
+      "title": "NO.011",
+      "file": "ch_011.txt",
+      "bytes": 10762,
+      "chars": 3618,
+      "first_30": "两人离那道开缝的工坊铁门不过三步，浮雾峡谷方向却先卷来一阵带"
+    },
+    {
+      "chapter": 12,
+      "title": "NO.012",
+      "file": "ch_012.txt",
+      "bytes": 17062,
+      "chars": 5742,
+      "first_30": "暗红晶核刚要炸开热浪，林栖反手扬出半把藻粉晃花对方视线，拽起"
+    },
+    {
+      "chapter": 13,
+      "title": "NO.013",
+      "file": "ch_013.txt",
+      "bytes": 8905,
+      "chars": 3010,
+      "first_30": "“能不能当证据，总得先摸清陈墨在巷口埋了多少暗哨。”林栖把幼"
+    },
+    {
+      "chapter": 14,
+      "title": "NO.014",
+      "file": "ch_014.txt",
+      "bytes": 16600,
+      "chars": 5574,
+      "first_30": "离开落锁的工坊，阿禾贴着湿漉漉的墙根绕过两条巡防暗道，一头扎"
+    },
+    {
+      "chapter": 15,
+      "title": "NO.015",
+      "file": "ch_015.txt",
+      "bytes": 13680,
+      "chars": 4606,
+      "first_30": "刺耳的铜哨和黄铜闸门落地的巨响顺着管道传出来时，守在外围暗巷"
+    },
+    {
+      "chapter": 16,
+      "title": "NO.016",
+      "file": "ch_016.txt",
+      "bytes": 10871,
+      "chars": 3701,
+      "first_30": "这点难得的松快没撑过两息，远处游春兽膜翼的摩擦声便猛地拔尖，"
+    },
+    {
+      "chapter": 17,
+      "title": "NO.017",
+      "file": "ch_017.txt",
+      "bytes": 16200,
+      "chars": 5442,
+      "first_30": "“它不躲了，跟咱们走。”  林栖把玻璃瓶往袖口里一塞，指尖还"
+    },
+    {
+      "chapter": 18,
+      "title": "NO.018",
+      "file": "ch_018.txt",
+      "bytes": 17926,
+      "chars": 6024,
+      "first_30": "两人趁着晨雾未散钻出裂缝，一路疾走赶回浮桥前哨。半道上，林栖"
+    },
+    {
+      "chapter": 19,
+      "title": "NO.019",
+      "file": "ch_019.txt",
+      "bytes": 17908,
+      "chars": 6047,
+      "first_30": "可这份轻快没走出半座浮桥便散了个干净。河面反涌上来的“回春橙"
+    },
+    {
+      "chapter": 20,
+      "title": "NO.020",
+      "file": "ch_020.txt",
+      "bytes": 10308,
+      "chars": 3458,
+      "first_30": "红光扫过两次没停脚，连个影子都没沾边。林栖把阿禾往蕨丛里又按"
+    },
+    {
+      "chapter": 21,
+      "title": "NO.021",
+      "file": "ch_021.txt",
+      "bytes": 9304,
+      "chars": 3142,
+      "first_30": "阿禾拽着林栖后领冲进蕨丛，靴底踩碎一地逆生的紫苔。陈墨的皮靴"
+    },
+    {
+      "chapter": 22,
+      "title": "NO.022",
+      "file": "ch_022.txt",
+      "bytes": 9589,
+      "chars": 3235,
+      "first_30": "阿禾吓得低头猛拍裤腿，仔细一瞧才松了半口气——那抹晃眼的白光"
+    },
+    {
+      "chapter": 23,
+      "title": "NO.023",
+      "file": "ch_023.txt",
+      "bytes": 10777,
+      "chars": 3617,
+      "first_30": "两人顶着柔缓的河风慢行了半里，渐离那片逆流紫苔树，眼看就要挨"
+    },
+    {
+      "chapter": 24,
+      "title": "NO.024",
+      "file": "ch_024.txt",
+      "bytes": 8661,
+      "chars": 2921,
+      "first_30": "林栖握紧掌心尚有余温的叉柄，跟着阿禾离开支流岸边，踩着石阶绕"
+    },
+    {
+      "chapter": 25,
+      "title": "NO.025",
+      "file": "ch_025.txt",
+      "bytes": 17517,
+      "chars": 5885,
+      "first_30": "林栖撕开干粮袋的那声脆响，比浮雾里扑棱翅膀的游春兽还刺耳。霉"
+    },
+    {
+      "chapter": 26,
+      "title": "NO.026",
+      "file": "ch_026.txt",
+      "bytes": 10478,
+      "chars": 3524,
+      "first_30": "两人没浪费这短短十息，趁三只幼崽按兵不动，撒腿顺着光尘箭头指"
+    },
+    {
+      "chapter": 27,
+      "title": "NO.027",
+      "file": "ch_027.txt",
+      "bytes": 12185,
+      "chars": 4111,
+      "first_30": "林栖脚还没迈出门槛，头顶那根哨杆就炸了音。  不是那种悠长的"
+    },
+    {
+      "chapter": 28,
+      "title": "NO.028",
+      "file": "ch_028.txt",
+      "bytes": 8598,
+      "chars": 2892,
+      "first_30": "林栖把最后半块藻饼往嘴里一塞，碎渣儿还卡在牙缝里，她也不掏，"
+    },
+    {
+      "chapter": 29,
+      "title": "NO.029",
+      "file": "ch_029.txt",
+      "bytes": 15473,
+      "chars": 5212,
+      "first_30": "那副硬撑出来的潇洒，偏偏只维持到浓雾彻底挡住陈墨视线的那一刻"
+    },
+    {
+      "chapter": 30,
+      "title": "NO.030",
+      "file": "ch_030.txt",
+      "bytes": 7811,
+      "chars": 2627,
+      "first_30": "谁料彩虹膜彻底合拢前，尾端抽回来的一根半透明虹彩藤须偏偏勾住"
+    },
+    {
+      "chapter": 31,
+      "title": "NO.031",
+      "file": "ch_031.txt",
+      "bytes": 8848,
+      "chars": 2967,
+      "first_30": "老藤嘀咕完这句，总算回过神来。他弯腰捞起脚边刚掉地的铁钩，领"
+    },
+    {
+      "chapter": 32,
+      "title": "NO.032",
+      "file": "ch_032.txt",
+      "bytes": 12812,
+      "chars": 4332,
+      "first_30": "林栖挥开拂过裙摆的虹彩碎片，大步抢上温室外的泥坡，才赶到守在"
+    },
+    {
+      "chapter": 33,
+      "title": "NO.033",
+      "file": "ch_033.txt",
+      "bytes": 10180,
+      "chars": 3415,
+      "first_30": "裂缝合拢后，河风卷着湿冷的水汽扑了满脸。阿禾顾不上多歇，瘸着"
+    },
+    {
+      "chapter": 34,
+      "title": "NO.034",
+      "file": "ch_034.txt",
+      "bytes": 9414,
+      "chars": 3182,
+      "first_30": "带着这股混杂的自由味儿，阿禾拎紧刚从市集角落赢回来的那袋货，"
+    },
+    {
+      "chapter": 35,
+      "title": "NO.035",
+      "file": "ch_035.txt",
+      "bytes": 17210,
+      "chars": 5769,
+      "first_30": "老藤没回话，手却往柜台底下摸。 阿禾耳朵一竖，听见木头拖地的"
+    },
+    {
+      "chapter": 36,
+      "title": "NO.036",
+      "file": "ch_036.txt",
+      "bytes": 8284,
+      "chars": 2776,
+      "first_30": "屋里一时静下来，窗外最后几盏光藻灯也全灭了。林栖低头去拾掇桌"
+    },
+    {
+      "chapter": 37,
+      "title": "NO.037",
+      "file": "ch_037.txt",
+      "bytes": 9892,
+      "chars": 3320,
+      "first_30": "陈墨的脚步声退远了，连靴底敲在浮泥上的闷响都听不见。林栖没急"
+    },
+    {
+      "chapter": 38,
+      "title": "NO.038",
+      "file": "ch_038.txt",
+      "bytes": 8309,
+      "chars": 2801,
+      "first_30": "守在靴边的幼崽甩了甩尾鳍，率先滑进起伏的浮泥深处，几眨眼就融"
+    },
+    {
+      "chapter": 39,
+      "title": "NO.039",
+      "file": "ch_039.txt",
+      "bytes": 8022,
+      "chars": 2710,
+      "first_30": "话音刚被岩风卷散，浮雾深处忽然又晃出一抹橘红马尾。原来阿禾压"
+    },
+    {
+      "chapter": 40,
+      "title": "NO.040",
+      "file": "ch_040.txt",
+      "bytes": 9976,
+      "chars": 3343,
+      "first_30": "浮泥通道口的风里飘着股刚煮开的甜浆味。林栖把玻璃共鸣晶瓶往胸"
+    },
+    {
+      "chapter": 41,
+      "title": "NO.041",
+      "file": "ch_041.txt",
+      "bytes": 10617,
+      "chars": 3575,
+      "first_30": "一口气甩开原地打转的陈墨，两人顺着浮泥深处又追过两道岩弯，终"
+    },
+    {
+      "chapter": 42,
+      "title": "NO.042",
+      "file": "ch_042.txt",
+      "bytes": 9601,
+      "chars": 3225,
+      "first_30": "可刚走到核心区入口，前头便横出一道红得发黑的泥墙封锁线。抄近"
+    },
+    {
+      "chapter": 43,
+      "title": "NO.043",
+      "file": "ch_043.txt",
+      "bytes": 8002,
+      "chars": 2692,
+      "first_30": "那阵轻快的步声没走多远，天色便沉进残阳里。低洼处的滞春雾气越"
+    },
+    {
+      "chapter": 44,
+      "title": "NO.044",
+      "file": "ch_044.txt",
+      "bytes": 10258,
+      "chars": 3482,
+      "first_30": "话音未落，深处那声沉闷的地脉震动轰然撞到脚底，漫满峡谷的乳白"
+    },
+    {
+      "chapter": 45,
+      "title": "NO.045",
+      "file": "ch_045.txt",
+      "bytes": 13776,
+      "chars": 4626,
+      "first_30": "这念头才刚落地，十步外那团蠢蠢欲动的腐春畸变便低吼着喷出一股"
+    },
+    {
+      "chapter": 46,
+      "title": "NO.046",
+      "file": "ch_046.txt",
+      "bytes": 10048,
+      "chars": 3384,
+      "first_30": "林栖把生物滤网死死抵住阿禾胸口，就像按灭灶膛里最后一簇火苗。"
+    },
+    {
+      "chapter": 47,
+      "title": "NO.047",
+      "file": "ch_047.txt",
+      "bytes": 12900,
+      "chars": 4313,
+      "first_30": "“别停！跑！” 林栖的呼吸还没平复，靴底却已踩进一块刚裂开的"
+    },
+    {
+      "chapter": 48,
+      "title": "NO.048",
+      "file": "ch_048.txt",
+      "bytes": 8561,
+      "chars": 2891,
+      "first_30": "话音还没落稳，阿禾抹了把眼角从岩缝里钻出来，刚凑到林栖身侧，"
+    },
+    {
+      "chapter": 49,
+      "title": "NO.049",
+      "file": "ch_049.txt",
+      "bytes": 9064,
+      "chars": 3048,
+      "first_30": "可那排橘色灯笼才刚亮齐，一阵带着霜碴的冷风便顺着河谷倒灌下来"
+    },
+    {
+      "chapter": 50,
+      "title": "NO.050",
+      "file": "ch_050.txt",
+      "bytes": 12838,
+      "chars": 4310,
+      "first_30": "悬桥残骸被猛地扯开，朽木咔嚓折断的刹那，林栖腰间那枚黄铜链坠"
+    },
+    {
+      "chapter": 51,
+      "title": "NO.051",
+      "file": "ch_051.txt",
+      "bytes": 18371,
+      "chars": 6177,
+      "first_30": "顺着引路的光斑一路追出市集浓雾，林栖在下游渡口截住了故意放慢"
+    },
+    {
+      "chapter": 52,
+      "title": "NO.052",
+      "file": "ch_052.txt",
+      "bytes": 7670,
+      "chars": 2580,
+      "first_30": "林栖手腕一抖，玻璃瓶口离那团还在抽搐的幼崽不过三寸。她本来打"
+    },
+    {
+      "chapter": 53,
+      "title": "NO.053",
+      "file": "ch_053.txt",
+      "bytes": 10632,
+      "chars": 3612,
+      "first_30": "“咚”的一声闷响，坠落的观测镜陷进半软的糖霜里，没碎，阿禾一"
+    },
+    {
+      "chapter": 54,
+      "title": "NO.054",
+      "file": "ch_054.txt",
+      "bytes": 9741,
+      "chars": 3283,
+      "first_30": "玻璃瓶塞得紧，里面那点微光像被掐住脖子的萤火虫，不肯再跳一下"
+    },
+    {
+      "chapter": 55,
+      "title": "NO.055",
+      "file": "ch_055.txt",
+      "bytes": 8642,
+      "chars": 2915,
+      "first_30": "光雾底下的浅坑并不深，林栖跌进一处软厚泥窝，刚要撑身爬起，外"
+    },
+    {
+      "chapter": 56,
+      "title": "NO.056",
+      "file": "ch_056.txt",
+      "bytes": 10073,
+      "chars": 3393,
+      "first_30": "才走出半里地，陈墨便在岔口停下，拐去查验边缘信标里的解冻霜纹"
+    },
+    {
+      "chapter": 57,
+      "title": "NO.057",
+      "file": "ch_057.txt",
+      "bytes": 8873,
+      "chars": 3001,
+      "first_30": "顺着那条流动的光斑往北行了约莫一盏茶功夫，老藤的身影彻底隐入"
+    },
+    {
+      "chapter": 58,
+      "title": "NO.058",
+      "file": "ch_058.txt",
+      "bytes": 8186,
+      "chars": 2768,
+      "first_30": "木门随话音又拉宽了半尺，屋里昏黄的光斑倾泻出来，映得少女脸上"
+    },
+    {
+      "chapter": 59,
+      "title": "NO.059",
+      "file": "ch_059.txt",
+      "bytes": 14020,
+      "chars": 4706,
+      "first_30": "纵身跃入裂口的那瞬，耳边风声急掠，先前伸出来邀约的那只手却在"
+    },
+    {
+      "chapter": 60,
+      "title": "NO.060",
+      "file": "ch_060.txt",
+      "bytes": 8041,
+      "chars": 2699,
+      "first_30": "焦糖河没张嘴咬人，却把脚底吸得像粘了口香糖，一抬就嘶啦一声裂"
+    },
+    {
+      "chapter": 61,
+      "title": "NO.061",
+      "file": "ch_061.txt",
+      "bytes": 12651,
+      "chars": 4255,
+      "first_30": "靴底那层黑泥不再往回长，反而顺着纹路往下淌，像是在给脚后跟补"
+    },
+    {
+      "chapter": 62,
+      "title": "NO.062",
+      "file": "ch_062.txt",
+      "bytes": 13602,
+      "chars": 4596,
+      "first_30": "两人循着发光脚印一口气奔至裂口前，里头原本欢快的幼崽低鸣却戛"
+    },
+    {
+      "chapter": 63,
+      "title": "NO.063",
+      "file": "ch_063.txt",
+      "bytes": 8109,
+      "chars": 2738,
+      "first_30": "沿着湿滑的岩壁往峡谷深处走了没一里，浮雾便浓得化不开，水汽扑"
+    },
+    {
+      "chapter": 64,
+      "title": "NO.064",
+      "file": "ch_064.txt",
+      "bytes": 16700,
+      "chars": 5640,
+      "first_30": "阿禾刚把袖口上那圈褐色的药渍抹干净，远处岩壁底下忽然“嗡”了"
+    },
+    {
+      "chapter": 65,
+      "title": "NO.065",
+      "file": "ch_065.txt",
+      "bytes": 10591,
+      "chars": 3555,
+      "first_30": "话音刚落，这所谓的“下次合作”来得比她们想的还快。两人绕出岩"
+    },
+    {
+      "chapter": 66,
+      "title": "NO.066",
+      "file": "ch_066.txt",
+      "bytes": 10502,
+      "chars": 3548,
+      "first_30": "可这口热汤终究没顶过透骨的寒气。下一瞬，裂缝里的白光骤然一涨"
+    },
+    {
+      "chapter": 67,
+      "title": "NO.067",
+      "file": "ch_067.txt",
+      "bytes": 8394,
+      "chars": 2832,
+      "first_30": "阿禾向来是个给根竿就往上爬的性子，既得了令，当真脚底抹油先溜"
+    },
+    {
+      "chapter": 68,
+      "title": "NO.068",
+      "file": "ch_068.txt",
+      "bytes": 9380,
+      "chars": 3179,
+      "first_30": "裂缝比照片里窄了半寸，陈墨的观测镜先撞上岩壁，发出“叮”的一"
+    },
+    {
+      "chapter": 69,
+      "title": "NO.069",
+      "file": "ch_069.txt",
+      "bytes": 11201,
+      "chars": 3769,
+      "first_30": "陈墨嘀咕完，转身顺着那三串脚印回浮桥前哨交差去了。林栖和阿禾"
+    },
+    {
+      "chapter": 70,
+      "title": "NO.070",
+      "file": "ch_070.txt",
+      "bytes": 11229,
+      "chars": 3783,
+      "first_30": "可这片刻安宁没撑过三息，裂缝里的热浪骤然抽空，阴冷湿气顺着岩"
+    },
+    {
+      "chapter": 71,
+      "title": "NO.071",
+      "file": "ch_071.txt",
+      "bytes": 17722,
+      "chars": 5953,
+      "first_30": "结果两人一路磨蹭到正午，快走到浮桥前的浮岩底下时，林栖的检讨"
+    },
+    {
+      "chapter": 72,
+      "title": "NO.072",
+      "file": "ch_072.txt",
+      "bytes": 17300,
+      "chars": 5822,
+      "first_30": "林栖笑着接过那包干鱼片，刚揣进斗篷暗袋，外头雾里却骤然传来一"
+    },
+    {
+      "chapter": 73,
+      "title": "NO.073",
+      "file": "ch_073.txt",
+      "bytes": 17895,
+      "chars": 6007,
+      "first_30": "林栖没拦她，提步跟出岩缝。两人沿浮土河岸往下游深一脚浅一脚地"
+    },
+    {
+      "chapter": 74,
+      "title": "NO.074",
+      "file": "ch_074.txt",
+      "bytes": 9351,
+      "chars": 3169,
+      "first_30": "阿禾偏不信邪，嘴里嘟囔着“听着分明是在招呼老熟人”，干脆蹲下"
+    },
+    {
+      "chapter": 75,
+      "title": "NO.075",
+      "file": "ch_075.txt",
+      "bytes": 6891,
+      "chars": 2321,
+      "first_30": "嘴上打着趣，可脚底湿泥还在暗暗往下陷，哪容得她们原地喘气。阿"
+    },
+    {
+      "chapter": 76,
+      "title": "NO.076",
+      "file": "ch_076.txt",
+      "bytes": 15271,
+      "chars": 5129,
+      "first_30": "两人在水里缓过一口气，这才互相拽着爬上干岸，顺着微光水势一路"
+    },
+    {
+      "chapter": 77,
+      "title": "NO.077",
+      "file": "ch_077.txt",
+      "bytes": 9328,
+      "chars": 3138,
+      "first_30": "林栖伸手拨开路边滑落的一团半透明胶质，那东西黏糊糊地挂在浮土"
+    },
+    {
+      "chapter": 78,
+      "title": "NO.078",
+      "file": "ch_078.txt",
+      "bytes": 8261,
+      "chars": 2780,
+      "first_30": "缠在腕间的淡金雾气很快散去，只在瓶底凝出了几滴亮晶晶的残液。"
+    },
+    {
+      "chapter": 79,
+      "title": "NO.079",
+      "file": "ch_079.txt",
+      "bytes": 14424,
+      "chars": 4834,
+      "first_30": "可两人还没来得及庆幸躲过一劫，下游雾障里忽地炸开一声刺耳的金"
+    },
+    {
+      "chapter": 80,
+      "title": "NO.080",
+      "file": "ch_080.txt",
+      "bytes": 16638,
+      "chars": 5600,
+      "first_30": "两人刚互相架着走出没多远，方才挨了那道怪光压迫的后劲便全翻了"
+    },
+    {
+      "chapter": 81,
+      "title": "NO.081",
+      "file": "ch_081.txt",
+      "bytes": 12286,
+      "chars": 4136,
+      "first_30": "可这点劫后余生的安稳没撑过几口气。林栖还捂着方才被调液反震扯"
+    },
+    {
+      "chapter": 82,
+      "title": "NO.082",
+      "file": "ch_082.txt",
+      "bytes": 12323,
+      "chars": 4153,
+      "first_30": "两人一前一后踩着暮色赶路，眼看就要摸到悬索桥脚，小径却先拐下"
+    },
+    {
+      "chapter": 83,
+      "title": "NO.083",
+      "file": "ch_083.txt",
+      "bytes": 12803,
+      "chars": 4329,
+      "first_30": "阿禾话音刚落，河边便传来木桨推离泥岸的闷响。陈墨早已蹬船入水"
+    },
+    {
+      "chapter": 84,
+      "title": "NO.084",
+      "file": "ch_084.txt",
+      "bytes": 14273,
+      "chars": 4803,
+      "first_30": "林栖把玻璃瓶往腰侧一挂，顺手抹了抹镜面上那点没干的雾，声音压"
+    },
+    {
+      "chapter": 85,
+      "title": "NO.085",
+      "file": "ch_085.txt",
+      "bytes": 8490,
+      "chars": 2870,
+      "first_30": "晨钟余音还没散尽，阿禾就被那股“蛋糕香”勾起了胆子。她顺手把"
+    },
+    {
+      "chapter": 86,
+      "title": "NO.086",
+      "file": "ch_086.txt",
+      "bytes": 10893,
+      "chars": 3673,
+      "first_30": "可这股松快劲儿还没过，脚下死橘色的泥面便又渗出丝丝焦甜雾气。"
+    },
+    {
+      "chapter": 87,
+      "title": "NO.087",
+      "file": "ch_087.txt",
+      "bytes": 12741,
+      "chars": 4308,
+      "first_30": "可她们沿着发光根须才往回走了几十步，脚下本该安分下去的微光却"
+    },
+    {
+      "chapter": 88,
+      "title": "NO.088",
+      "file": "ch_088.txt",
+      "bytes": 7874,
+      "chars": 2648,
+      "first_30": "两人顶着峡谷冷风一路快步赶回浮桥入口，斗篷下摆还挂着琥珀胶质"
+    },
+    {
+      "chapter": 89,
+      "title": "NO.089",
+      "file": "ch_089.txt",
+      "bytes": 17409,
+      "chars": 5885,
+      "first_30": "两人一路向东穿过雾气浓重的岩廊，没半个时辰便绕到了旧巢岛边缘"
+    },
+    {
+      "chapter": 90,
+      "title": "NO.090",
+      "file": "ch_090.txt",
+      "bytes": 9807,
+      "chars": 3323,
+      "first_30": "嘴上骂得响亮，阿禾脚底下却诚实得很，没两步便小跑着追上来，故"
+    },
+    {
+      "chapter": 91,
+      "title": "NO.091",
+      "file": "ch_091.txt",
+      "bytes": 17427,
+      "chars": 5853,
+      "first_30": "可她们才踩着步点抢进前头那片被地脉折腾得坑洼不平的泥地，脚底"
+    },
+    {
+      "chapter": 92,
+      "title": "NO.092",
+      "file": "ch_092.txt",
+      "bytes": 10495,
+      "chars": 3557,
+      "first_30": "林栖接过叉子时，指尖刚蹭到阿禾护目镜沿上一抹暗褐泥渍。  “"
+    }
+  ]
+}

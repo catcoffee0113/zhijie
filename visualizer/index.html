@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="织界可视化工作台，浏览《巨兽与恒温带》的世界书、章节与 Genesis 生产状态。" />
+  <title>织界 · 巨兽与恒温带</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain"></div>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand-mark"><span class="brand-glyph">织</span><div><strong>织界</strong><small>LONGFORM STUDIO</small></div></div>
+      <div class="project-chip"><span class="pulse"></span><div><b>巨兽与恒温带</b><small>公开案例工作区</small></div></div>
+      <nav class="nav" aria-label="工作区导航">
+        <button class="nav-item active" data-view="overview"><span>◈</span>项目总览</button>
+        <button class="nav-item" data-view="world"><span>◇</span>世界书</button>
+        <button class="nav-item" data-view="chapters"><span>▤</span>章节索引</button>
+        <button class="nav-item" data-view="timeline"><span>⌁</span>Genesis 时间线</button>
+      </nav>
+      <div class="sidebar-foot"><small>PUBLIC CASE / v0.1</small><span>作者最终确认保留在流程中</span></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div><div class="eyebrow">ZHIJIE / PROJECT WORKSPACE</div><h1 id="page-title">项目总览</h1></div>
+        <div class="top-actions"><span class="sync-dot"></span><span id="sync-label">案例数据已同步</span><button id="about-btn" class="ghost-btn">公开边界</button></div>
+      </header>
+
+      <section id="overview" class="view active-view">
+        <div class="hero-grid">
+          <div class="hero-card">
+            <div class="hero-kicker">LONGFORM CREATION / CASE 001</div>
+            <h2>让世界继续<br /><em>生长</em>，而不是重来。</h2>
+            <p>织界把世界规则、角色知情、章节事实和创世决策保存在同一条可恢复的生产链里。这里展示的是《巨兽与恒温带》的真实公开成果。</p>
+            <div class="hero-meta"><span>世界状态可追踪</span><span>章节事实可引用</span><span>作者决策保留</span></div>
+          </div>
+          <div class="constellation-card" aria-label="案例统计">
+            <div class="constellation"><i></i><i></i><i></i><i></i><span class="orbit orbit-a"></span><span class="orbit orbit-b"></span><b>90</b><small>结构化章节</small></div>
+            <div class="constellation-caption"><span>PUBLIC MANUSCRIPT</span><strong id="overview-chars">293,170 字</strong><small>另保留 2 个补充章节文件</small></div>
+          </div>
+        </div>
+        <div class="stat-row">
+          <article class="stat-card"><span class="stat-label">世界书实体</span><strong id="world-count">—</strong><small>规则、角色、地点与生态</small></article>
+          <article class="stat-card"><span class="stat-label">Genesis 事件</span><strong id="event-count">—</strong><small>离线演示的决策与编译流</small></article>
+          <article class="stat-card"><span class="stat-label">正式提交</span><strong id="commit-count">—</strong><small>已写入章节提交 head</small></article>
+          <article class="stat-card accent"><span class="stat-label">当前状态</span><strong>可继续</strong><small>下一章从已保存状态开始</small></article>
+        </div>
+        <div class="section-heading"><div><span class="eyebrow">CASE WINDOW</span><h3>一眼看到作品和系统</h3></div><button class="text-btn" data-jump="chapters">打开章节索引 →</button></div>
+        <div class="feature-grid">
+          <button class="feature-card world-feature" data-jump="world"><span class="feature-index">01 / WORLD BOOK</span><h3>恒温带不是标签</h3><p>它有温度、物质、迁徙和生态后果，章节可以继续引用这些状态。</p><span class="feature-arrow">↗</span></button>
+          <button class="feature-card chapter-feature" data-jump="chapters"><span class="feature-index">02 / CHAPTERS</span><h3>正文真的在这里</h3><p>从《相位滞后的第一声》开始，公开章节标题、字数和正文节选。</p><span class="feature-arrow">↗</span></button>
+          <button class="feature-card time-feature" data-jump="timeline"><span class="feature-index">03 / GENESIS</span><h3>决定留下痕迹</h3><p>决策采纳、开篇编译、世界生效和正式提交都有明确阶段。</p><span class="feature-arrow">↗</span></button>
+        </div>
+      </section>
+
+      <section id="world" class="view">
+        <div class="view-intro"><div><span class="eyebrow">WORLD BOOK / PUBLIC STATE</span><h2>世界书</h2><p>《巨兽与恒温带》的规则、实体和人物被拆成可以被章节引用的公开状态。</p></div><div class="view-badge">6 个公开条目</div></div>
+        <div id="world-grid" class="world-grid"></div>
+        <div class="quote-panel"><span class="quote-mark">“</span><p>数据准一分，大家多吃一口肉；数据歪一寸，全得喝西北风。</p><small>第 01 章 · 《相位滞后的第一声》</small></div>
+      </section>
+
+      <section id="chapters" class="view">
+        <div class="view-intro chapter-intro"><div><span class="eyebrow">MANUSCRIPT / 90 STRUCTURED CHAPTERS</span><h2>章节索引</h2><p>从章节事实到正文节选，作品成果完整公开。点击任意章节打开原始文本文件。</p></div><div class="chapter-summary"><strong id="chapter-total">90</strong><span>结构化章节<br />293,170 字</span></div></div>
+        <div class="chapter-toolbar"><label class="search-box"><span>⌕</span><input id="chapter-search" type="search" placeholder="搜索章节标题或正文节选" /></label><div class="filter-pills"><button class="filter-pill active" data-filter="all">全部</button><button class="filter-pill" data-filter="early">前 10 章</button><button class="filter-pill" data-filter="late">后 10 章</button></div></div>
+        <div id="chapter-list" class="chapter-list"></div>
+      </section>
+
+      <section id="timeline" class="view">
+        <div class="view-intro"><div><span class="eyebrow">GENESIS V4 / 62 EVENTS</span><h2>生产时间线</h2><p>这条时间线来自离线 Genesis V4 演示，显示创世决策如何进入世界与章节生产。</p></div><div class="view-badge green">OFFLINE VERIFIED</div></div>
+        <div class="timeline-layout"><div id="timeline-list" class="timeline-list"></div><aside class="runtime-panel"><span class="eyebrow">RUNTIME SNAPSHOT</span><h3>可恢复生产</h3><div class="runtime-line"><span>Volume Outline</span><b>v1 · 8 章</b></div><div class="runtime-line"><span>正式提交</span><b>01 → 03</b></div><div class="runtime-line"><span>角色知情</span><b>已隔离</b></div><div class="runtime-line"><span>世界版本</span><b>edition 1 → 2</b></div><div class="runtime-note">作者请求、差分补丁和角色视图都保留在流程中，下一次运行可以从这里继续。</div></aside></div>
+      </section>
+    </main>
+  </div>
+  <dialog id="about-dialog"><div class="dialog-head"><span class="eyebrow">PUBLICATION NOTE</span><button id="close-dialog" class="close-btn">×</button></div><h2>公开边界</h2><p>本界面公开作品章节、世界设定和脱敏后的 Genesis 状态。仓库不包含账号凭据、Cookie、CSRF、平台后台或个人运行日志。</p><p>结构化导出统计为 90 章。章节目录额外保留 `ch_091.txt` 和 `ch_092.txt` 作为补充文件，因此文件总数为 92。作品正文的版权和再发布授权由作者自行决定。</p></dialog>
+  <script src="app.js" defer></script>
+</body>
+</html>

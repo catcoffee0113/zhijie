@@ -1,0 +1,16 @@
+{
+  "book_title": "巨兽与恒温带",
+  "structured_chapter_count": 90,
+  "structured_total_pure_chars": 293170,
+  "chapter_files_present": 92,
+  "supplemental_chapter_files": [91, 92],
+  "canonical_range": "1-90",
+  "source_note": "The structured export contains 90 chapters. The public chapter directory preserves ch_091.txt and ch_092.txt as supplemental files because they are present in the captured chapter set but absent from the structured export.",
+  "first_chapter": "相位滞后的第一声",
+  "last_structured_chapter": "暴风眼前的静默守夜",
+  "publication": {
+    "status": "author_work_publication",
+    "license": "unspecified_by_author",
+    "repository_license_does_not_cover_book_text": true
+  }
+}
