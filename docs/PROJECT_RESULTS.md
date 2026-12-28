@@ -157,7 +157,29 @@ ObjectWorld 局部试演
 
 默认发布包只使用 Python 标准库和确定性合成角色替身。真实模型、GPU、云端 API、GUI 工作台、项目数据库和平台账号都留在包外，由作者显式配置。发布包不包含小说正文、Cookie、CSRF、会话令牌、浏览器配置、本地模型、运行日志或 `MyMidleAi/storage`。
 
-## 七、公开边界
+## 七、创新机制与复现入口
+
+### 粉红大象效应的工程处理
+
+如果把“不要写某个词”直接塞进 prompt，禁词本身就进入了当前语义上下文。织界把这个风险转化为解码层问题。生产路径通过 `/tokenize` 获取 token ID，对安全 token 使用有限负 `logit_bias`，同时保护人物名、功能字、标点、世界核心术语和当前章必需词。多 token 短语如果包含高频功能字或标点，会跳过危险的单字惩罚，避免普通汉语被误伤。
+
+这不是绝对禁用，也不是模型永远不会想到该词。它是降低负面提示激活风险的概率控制策略。
+
+### 循环惩罚和文风反馈闭环
+
+`OnlinePenaltyTracker` 按章节统计固定 cliché catalog，比较预算、超额量和有限权重。超预算时惩罚变得更负，干净章节受控衰减。最近 12 章的 motif window 用于跨章 document frequency 冷却，并保护世界核心术语、人物名和当前计划必要词。上一章的互动、明喻和“不是……而是”遥测可以形成下一章 AuthorMind 提示。
+
+章节状态、history 和 bias 是在线调节。它们不是强化学习 loss。符合门槛的候选可以写入 `style_dpo_pairs.jsonl`，但该 JSONL 只是偏好数据收集格式，当前公开代码没有执行 DPO、LoRA 或 Control Vector 训练，也没有自动回灌模型权重。
+
+### 文风 anchor、局部改写和门控
+
+真人文风 anchor 以受限的 prefix messages 提供节奏、句式密度和对白自然度。生产配置可以启用 llama.cpp prompt cache，历史运行日志出现过缓存条目分配和淘汰。当前没有请求级 cache hit、复用率或 anchor 专属收益指标，部分上下文还可能禁用 `cache_reuse`，所以公开说明使用“文风 anchor 输入”，不把每章 KV 复用收益写成已证明结果。局部自然度工作流先做规则诊断和高风险段落选择，再生成短段候选。确定性门控保护姓名、数字、对白、视角、事实、因果、长度和元说明。失败候选回滚原文，原文、候选和报告都应保留。
+
+### 可复现入口
+
+发布包提供 [技术白皮书](../release/zhijie-assistant-v0.1.0/docs/TECHNICAL_WHITEPAPER.md)、[复现指南](../release/zhijie-assistant-v0.1.0/docs/REPRODUCIBILITY_GUIDE.md)、[文风循环协议](../release/zhijie-assistant-v0.1.0/docs/STYLE_LOOP_SPEC.md)、[实验矩阵](../release/zhijie-assistant-v0.1.0/repro/EXPERIMENT_MATRIX.md) 和三个标准库实验脚本。实验可以在无模型、无 GPU、无网络条件下复核状态更新、假 tokenizer bias 和 gate ablation。真实解码联调仍需要外部 `llama-server`、Qwen GGUF 和 `/tokenize`。
+
+## 八、公开边界
 
 以下内容不会进入公开仓库
 

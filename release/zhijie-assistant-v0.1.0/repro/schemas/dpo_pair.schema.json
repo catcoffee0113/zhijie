@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["chapter", "kind", "reason", "metrics", "chosen", "rejected"],
+  "properties": {
+    "chapter": {"type": "integer", "minimum": 1},
+    "kind": {"const": "style_preference"},
+    "reason": {"type": "string"},
+    "metrics": {"type": "object"},
+    "chosen": {"type": "string"},
+    "rejected": {"type": "string"}
+  }
+}

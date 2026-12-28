@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["ok", "violations", "length_ratio"],
+  "properties": {
+    "ok": {"type": "boolean"},
+    "violations": {"type": "array", "items": {"type": "string"}},
+    "length_ratio": {"type": "number"},
+    "dialogue_count_original": {"type": "integer"},
+    "dialogue_count_candidate": {"type": "integer"}
+  }
+}

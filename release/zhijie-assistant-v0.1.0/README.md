@@ -35,7 +35,27 @@ validate          校验项目结构和输入文件
 resume            从项目检查点恢复
 style-profile     从作者提供的文本生成文风档案
 humanize-review   生成内部自然度诊断，不声称平台检测结果
+style-state-init  创建在线文风状态文件
+style-score       统计章节内部文风指标
+style-update      更新章节惩罚、motif 窗口和 history
+style-bias        用假 token map 复核解码偏置形状
+gate-check        运行确定性结构门控
+dpo-record        写入待审阅的偏好样本 JSONL
+repro-run         运行离线文风循环实验
+ablation-run      运行门控消融实验
 ```
+
+## 可复现研究入口
+
+发布包新增 [技术白皮书](docs/TECHNICAL_WHITEPAPER.md)、[复现指南](docs/REPRODUCIBILITY_GUIDE.md)、[文风循环协议](docs/STYLE_LOOP_SPEC.md)、[粉红大象效应说明](docs/PINK_ELEPHANT_AND_NEGATIVE_PROMPTING.md)、[实验矩阵](repro/EXPERIMENT_MATRIX.md) 和 [限制清单](docs/EXPERIMENTAL_LIMITATIONS.md)。
+
+```powershell
+python -I -B -X utf8 repro\run_offline_style_loop.py
+python -I -B -X utf8 repro\run_penalty_update.py
+python -I -B -X utf8 repro\run_gate_ablation.py
+```
+
+这些实验完全离线，验证状态转移、有限负偏置、motif 冷却和确定性门控。它们不提供模型质量证明，也不代表第三方 AI 检测器、平台审核或分发结果。DPO JSONL 只是偏好数据收集格式，公开包没有执行 LoRA、DPO 或 Control Vector 训练。
 
 ## 文风与自然度
 

@@ -72,6 +72,20 @@
 
 仓库提供一个可解压的 [Genesis V4 AI 助手发布包](release/zhijie-assistant-v0.1.0/README.md)。它包含离线创世演示、文风档案接口、自然度诊断、项目文件契约、恢复协议和安全边界。默认不启动模型、不访问网络、不携带正文、数据库、凭据或运行日志。真实模型接入需要作者在包外配置并确认。
 
+### 大型项目级复现材料
+
+发布包新增 [技术白皮书](release/zhijie-assistant-v0.1.0/docs/TECHNICAL_WHITEPAPER.md)、[复现指南](release/zhijie-assistant-v0.1.0/docs/REPRODUCIBILITY_GUIDE.md)、[文风循环协议](release/zhijie-assistant-v0.1.0/docs/STYLE_LOOP_SPEC.md)、[实验矩阵](release/zhijie-assistant-v0.1.0/repro/EXPERIMENT_MATRIX.md) 和 [实验限制](release/zhijie-assistant-v0.1.0/docs/EXPERIMENTAL_LIMITATIONS.md)。这些材料把粉红大象效应、tokenizer-aware 解码偏置、循环惩罚、motif 冷却、文风 anchor、局部改写、确定性门控和 DPO 数据边界写成可检查协议。
+
+公开包提供三个无模型离线实验入口
+
+```powershell
+python -I -B -X utf8 repro\run_offline_style_loop.py
+python -I -B -X utf8 repro\run_penalty_update.py
+python -I -B -X utf8 repro\run_gate_ablation.py
+```
+
+离线协议可以证明状态形状和结构门控能够复现，不能推出第三方 AI 检测器分数、平台审核、签约、推荐或分发结果。DPO JSONL 只是偏好数据收集接口，当前公开代码没有完成 LoRA、DPO 或 Control Vector 训练。
+
 ## 设计原则
 
 - 作者拥有自己的稿件、账号和最终提交决定权

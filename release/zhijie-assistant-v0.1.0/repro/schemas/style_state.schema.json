@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["chapter", "weights", "motif_window", "history", "dynamic_phrases"],
+  "properties": {
+    "chapter": {"type": "integer", "minimum": 0},
+    "weights": {"type": "object", "additionalProperties": {"type": "number"}},
+    "motif_window": {"type": "array", "maxItems": 12, "items": {"type": "array", "items": {"type": "string"}}},
+    "history": {"type": "array", "maxItems": 60, "items": {"type": "object"}},
+    "dynamic_phrases": {"type": "object", "additionalProperties": {"type": "number"}}
+  }
+}

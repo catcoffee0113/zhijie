@@ -16,6 +16,14 @@ python zhijie_cli.py validate <project>
 python zhijie_cli.py resume <project>
 python zhijie_cli.py style-profile <source.txt> <project/style-profile.json>
 python zhijie_cli.py humanize-review <chapter.txt>
+python zhijie_cli.py repro-run
+python zhijie_cli.py ablation-run
+python zhijie_cli.py style-state-init <state.json>
+python zhijie_cli.py style-score <chapter.txt>
+python zhijie_cli.py style-update <chapter.txt> <state.json>
+python zhijie_cli.py style-bias <state.json> <token-map.json>
+python zhijie_cli.py gate-check <original.txt> <candidate.txt>
+python zhijie_cli.py dpo-record <pairs.jsonl> <chapter> <chosen.txt> <rejected.txt>
 ```
 
 ## 初始化项目
@@ -55,6 +63,10 @@ python zhijie_cli.py humanize-review <chapter.txt>
 - 未引入无法追溯的新事实
 
 ## 文风和自然度
+
+发布包中的在线文风协议分为四层。`StyleProfile` 保存表达层统计，章节计数更新有限惩罚权重，tokenizer-aware bias 将安全的负偏置交给解码层，局部候选再经过确定性门控。粉红大象效应的处理重点是把禁用风险从负面 prompt 迁移到受保护的解码约束，避免把禁词反复写进语义上下文。有限 `logit_bias` 只改变概率，不是绝对黑名单。
+
+`style_dpo_pairs.jsonl` 只表示待审阅的 chosen/rejected 数据。当前发布包没有执行 DPO、LoRA 或 Control Vector 训练，也没有自动改变模型权重。详见 [STYLE_LOOP_SPEC.md](docs/STYLE_LOOP_SPEC.md) 和 [EXPERIMENTAL_LIMITATIONS.md](docs/EXPERIMENTAL_LIMITATIONS.md)。
 
 `style-profile` 从作者明确提供的文本中抽取文风统计。它会记录段落长度、句子长度、对白比例和少量均匀采样的样例。
 

@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["token_bias", "reasons", "protected"],
+  "properties": {
+    "token_bias": {"type": "object", "additionalProperties": {"type": "number"}},
+    "reasons": {"type": "object", "additionalProperties": {"type": "array", "items": {"type": "string"}}},
+    "protected": {"type": "array", "items": {"type": "string"}}
+  }
+}
