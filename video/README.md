@@ -1,5 +1,7 @@
 # 织界技术宣传片素材
 
+> 当前发布候选为无旁白版本。成片使用原创氛围音乐和画面字幕，避免系统语音影响观看。
+
 本目录包含织界架构宣传片的可复用素材和生成脚本。
 
 ## 文件
@@ -7,10 +9,12 @@
 - `generate_video.py` 生成 1280×720、24 FPS 的画面轨道和缩略图
 - `VIDEO_SCRIPT.md` 分镜、旁白、口径说明和发布文案
 - `narration.txt` 中文旁白稿
-- `narration.wav` 由 Windows 中文语音合成的旁白音频
+- `zhijie_ambient_score.wav` 原创程序化氛围音乐
+- `generate_music.py` 背景音乐生成脚本
 - `zhijie_genesis_architecture.srt` 外挂字幕
-- `zhijie_genesis_architecture.mp4` 合并旁白后的发布候选成片
-- `zhijie_genesis_architecture_thumbnail.png` 视频缩略图
+- `zhijie_genesis_cinematic_caption.mp4` 无音频的电影感画面轨道
+- `zhijie_genesis_cinematic.mp4` 无旁白、带原创氛围音乐的发布候选成片
+- `zhijie_genesis_cinematic_thumbnail.png` 视频缩略图
 
 ## 生成方式
 
@@ -19,10 +23,10 @@ python .\generate_video.py
 
 $ffmpeg = 'C:\Program Files (x86)\Lenovo\LegionZone\3.0.1.12093\SEGamingAI\services\editor\ffmpeg.exe'
 & $ffmpeg -y `
-  -i '.\zhijie_genesis_architecture_caption.mp4' `
-  -i '.\narration.wav' `
-  -c:v libx264 -pix_fmt yuv420p -c:a aac -b:a 160k -shortest `
-  '.\zhijie_genesis_architecture.mp4'
+  -i '.\zhijie_genesis_cinematic_caption.mp4' `
+  -i '.\zhijie_ambient_score.wav' `
+  -c:v h264_mf -pix_fmt yuv420p -c:a aac -b:a 160k -shortest `
+  '.\zhijie_genesis_cinematic.mp4'
 ```
 
 ## 口径

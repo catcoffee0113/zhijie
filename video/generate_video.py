@@ -4,8 +4,8 @@ from PIL import Image, ImageDraw, ImageFont
 
 OUT = Path(r'D:\geminiwork\zhijie\video')
 OUT.mkdir(parents=True, exist_ok=True)
-VIDEO = OUT / 'zhijie_genesis_architecture_caption.mp4'
-THUMB = OUT / 'zhijie_genesis_architecture_thumbnail.png'
+VIDEO = OUT / 'zhijie_genesis_cinematic_caption.mp4'
+THUMB = OUT / 'zhijie_genesis_cinematic_thumbnail.png'
 W, H, FPS = 1280, 720, 24
 FONT = r'C:\Windows\Fonts\Noto Sans SC (TrueType).otf'
 FONT_BOLD = r'C:\Windows\Fonts\Noto Sans SC Bold (TrueType).otf'
@@ -33,32 +33,68 @@ def draw_text(draw, xy, text, size=28, fill=COLORS['white'], bold=False, anchor=
 def panel(draw, box, fill=COLORS['panel'], outline=COLORS['line'], radius=20):
     rounded(draw, box, radius, fill, outline, 2)
 
-def gradient(tone=(8,14,28)):
-    arr = np.zeros((H, W, 3), dtype=np.uint8)
-    for y in range(H):
-        a = y / H
-        arr[y,:,0] = min(255, int(tone[0] + 7*a))
-        arr[y,:,1] = min(255, int(tone[1] + 14*a))
-        arr[y,:,2] = min(255, int(tone[2] + 28*a))
-    # soft light bands
+def gradient(tone=(8,14,28), scene_no=0, phase=0.0):
     yy, xx = np.mgrid[0:H, 0:W]
-    glow = np.exp(-((xx-W*0.77)**2/(W*0.45)**2 + (yy-H*0.18)**2/(H*0.65)**2))
-    arr[:,:,1] = np.clip(arr[:,:,1] + glow*18, 0, 255)
-    arr[:,:,2] = np.clip(arr[:,:,2] + glow*30, 0, 255)
-    return arr
+    arr = np.zeros((H, W, 3), dtype=np.float64)
+    # Deep blue-black base with a restrained cinematic vignette.
+    arr[:, :, 0] = tone[0] + 5 * yy / H
+    arr[:, :, 1] = tone[1] + 12 * yy / H
+    arr[:, :, 2] = tone[2] + 26 * yy / H
+    palette = [(45, 211, 190), (91, 151, 255), (167, 129, 255), (255, 188, 82)]
+    c = palette[scene_no % len(palette)]
+    centers = [(.16,.18),(.82,.14),(.66,.77),(.27,.72)]
+    cx, cy = centers[scene_no % len(centers)]
+    glow = np.exp(-(((xx-W*cx)/(W*.42))**2 + ((yy-H*cy)/(H*.58))**2))
+    arr[:, :, 0] += glow * c[0] * .16
+    arr[:, :, 1] += glow * c[1] * .22
+    arr[:, :, 2] += glow * c[2] * .28
+    # Aurora ribbons, faint enough to preserve typography.
+    ribbon = np.exp(-((yy - (H*(.18 + .10*np.sin(xx/W*5.0 + phase*2.0))))/(H*.08))**2)
+    arr[:, :, 1] += ribbon * 8
+    arr[:, :, 2] += ribbon * 18
+    # Tiny archival dust and stars.
+    rng = np.random.default_rng(9000 + scene_no)
+    stars = rng.random((H, W))
+    star_mask = (stars > .9988).astype(float)
+    arr[:, :, 0] += star_mask * 28
+    arr[:, :, 1] += star_mask * 40
+    arr[:, :, 2] += star_mask * 56
+    # Vignette to center the eye.
+    dist = ((xx-W*.5)/(W*.72))**2 + ((yy-H*.5)/(H*.78))**2
+    vig = np.clip(1.0 - .38*np.maximum(dist-0.15, 0), .55, 1.0)
+    arr *= vig[:, :, None]
+    return np.clip(arr, 0, 255).astype(np.uint8)
 
-def base(scene_no, total, title, kicker='织界 Zhijie · 单卡长线创作'):
-    img = Image.fromarray(gradient(), 'RGB')
+def glass_panel(draw, box, fill=(15, 29, 51, 224), outline=(65, 109, 155), radius=24):
+    # PIL RGB fallback keeps the glass effect crisp and portable.
+    draw.rounded_rectangle(box, radius=radius, fill=fill[:3], outline=outline, width=2)
+    x1,y1,x2,y2=box
+    draw.line((x1+24,y1+2,x2-24,y1+2), fill=(130,205,220), width=1)
+
+def draw_orbit(draw, cx, cy, rx, ry, color, width=2, angle=0):
+    draw.ellipse((cx-rx, cy-ry, cx+rx, cy+ry), outline=color, width=width)
+    px = cx + int(rx*math.cos(angle)); py = cy + int(ry*math.sin(angle))
+    draw.ellipse((px-5,py-5,px+5,py+5), fill=color)
+
+def base(scene_no, total, title, kicker='织界 Zhijie · 深海档案 / SINGLE-CARD LONGFORM'):
+    img = Image.fromarray(gradient(scene_no=scene_no), 'RGB')
     d = ImageDraw.Draw(img)
-    d.line((48, 48, W-48, 48), fill=COLORS['line'], width=2)
-    draw_text(d, (52, 22), kicker, 18, COLORS['muted'])
-    draw_text(d, (52, 75), title, 34, COLORS['white'], True)
-    # progress
-    x1, x2, y = 52, W-52, H-34
-    d.line((x1, y, x2, y), fill=(31, 54, 80), width=5)
-    d.line((x1, y, x1 + (x2-x1)*(scene_no+1)/total, y), fill=COLORS['cyan'], width=5)
-    draw_text(d, (x1, H-25), f'{scene_no+1:02d} / {total:02d}', 16, COLORS['muted'], anchor='lm')
-    draw_text(d, (x2, H-25), 'github.com/catcoffee0113/zhijie', 16, COLORS['muted'], anchor='rm')
+    accent = [COLORS['cyan'], COLORS['blue'], COLORS['purple'], COLORS['amber']][scene_no % 4]
+    # Museum-label top rail.
+    d.line((42, 42, W-42, 42), fill=(59, 100, 143), width=1)
+    d.line((42, 43, 260, 43), fill=accent, width=3)
+    draw_text(d, (48, 16), kicker, 15, COLORS['muted'])
+    draw_text(d, (48, 67), title, 34, COLORS['white'], True)
+    draw_text(d, (W-48, 18), f'ARCHIVE / {scene_no+1:02d}', 14, accent, anchor='ra')
+    # Fine orbit geometry behind the content.
+    draw_orbit(d, 1080, 170, 150, 54, (35, 77, 111), 1, scene_no*.47)
+    draw_orbit(d, 1080, 170, 218, 84, (25, 61, 92), 1, scene_no*.31+1.2)
+    # Progress rail and compact repository mark.
+    x1, x2, y = 48, W-48, H-28
+    d.line((x1, y, x2, y), fill=(27, 52, 79), width=4)
+    d.line((x1, y, x1 + (x2-x1)*(scene_no+1)/total, y), fill=accent, width=4)
+    draw_text(d, (x1, H-19), f'{scene_no+1:02d} / {total:02d}', 14, COLORS['muted'], anchor='lm')
+    draw_text(d, (x2, H-19), 'github.com/catcoffee0113/zhijie', 14, COLORS['muted'], anchor='rm')
     return img, d
 
 def node(d, xy, label, color, sub=None, r=58):
@@ -246,7 +282,18 @@ def main():
     for i,dur in enumerate(SCENE_DUR):
         frames=int(dur*FPS)
         for n in range(frames):
-            img=scene_frame(i,n/max(1,frames-1),total)
+            progress=n/max(1,frames-1)
+            img=scene_frame(i,progress,total)
+            # Cinematic fade between archive cards, 0.7 s at each edge.
+            fade_frames=max(1,int(FPS*.7))
+            alpha=1.0
+            if n < fade_frames:
+                alpha=min(alpha, n/max(1,fade_frames))
+            if n >= frames-fade_frames:
+                alpha=min(alpha, (frames-1-n)/max(1,fade_frames-1))
+            if alpha < 1.0:
+                overlay=Image.new('RGB',(W,H),(2,5,12))
+                img=Image.blend(overlay,img,float(alpha))
             arr=cv2.cvtColor(np.array(img), cv2.COLOR_RGB2BGR)
             writer.write(arr)
     writer.release()
