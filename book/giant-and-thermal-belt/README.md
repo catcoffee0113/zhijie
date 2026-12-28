@@ -22,6 +22,7 @@
 
 ## 查看方式
 
-- 在 GitHub 中直接打开 `chapters/ch_001.txt` 等章节文件
+- 先打开 [章节阅读总目录](INDEX.md)，从表格点击任意一章
+- 也可以在 GitHub 中直接打开 `chapters/ch_001.txt` 等章节文件
 - 运行仓库中的 [织界可视化软件](../../visualizer/README.md)，从章节列表、世界书和生产时间线浏览案例
 - 先阅读 [案例说明](../../release/zhijie-assistant-v0.1.0/docs/CASE_GIANT_AND_THERMAL_BELT.md)，了解作品与系统能力之间的关系
