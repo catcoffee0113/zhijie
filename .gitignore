@@ -1,0 +1,26 @@
+# Local credentials and browser state
+auth.json
+*.auth.json
+state.json
+.browser-profile/
+
+# Local runtime output
+*.log
+*-log*.txt
+progress*.json
+upload-log.txt
+
+# Local content and generated files
+*.zip
+*.crx
+output/
+runs/
+backups/
+fanqie_export/
+fanqie_export_82_110/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
