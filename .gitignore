@@ -9,6 +9,12 @@ state.json
 *-log*.txt
 progress*.json
 upload-log.txt
+tools/__pycache__/
+visualizer/test-overview.png
+video/__pycache__/
+video/_ui_*.mp4
+video/review_frames*/
+video/final_samples/
 
 # Local content and generated files
 *.zip
